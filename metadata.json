@@ -1,0 +1,6 @@
+{
+  "name": "Docking-in 화물 상태추적 플랫폼",
+  "description": "차주 원터치 상태 보고, 지오펜스 자동감지, 물류센터 실시간 도크 대시보드 및 대기비 자동 계산 시스템",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
